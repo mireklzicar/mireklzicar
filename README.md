@@ -1,6 +1,6 @@
 # Miroslav Lžičař
 
-Research engineer building representations, search and evaluation systems for scientific discovery. CTO and cofounder at [Deep MedChem](https://deepmedchem.com/); independent research through [Mereology Labs](https://mereologylabs.com/).
+Research engineer building representations, search and evaluation systems for scientific discovery. CTO and cofounder at [Deep MedChem](https://deepmedchem.com/).
 
 [Website](https://mireklzicar.com/) · [Google Scholar](https://scholar.google.com/citations?user=YEBMihIAAAAJ) · [LinkedIn](https://www.linkedin.com/in/miroslavlzicar/) · [X](https://x.com/miroslavlzicar) · [Email](mailto:lzicar2000@gmail.com)
 
